@@ -1,0 +1,24 @@
+{
+  "name": "vite-plugin-ceanup-build",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/plusgut/vite-plugin-ceanup-build#readme",
+  "bugs": {
+    "url": "https://github.com/plusgut/vite-plugin-ceanup-build/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/plusgut/vite-plugin-ceanup-build.git"
+  },
+  "license": "MIT",
+  "author": "Carlo Jeske",
+  "type": "module",
+  "main": "src/cleanupBuild.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.58.0",
+    "oxlint": "^1.73.0"
+  }
+}
